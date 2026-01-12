@@ -1,0 +1,27 @@
+How to Play – Let’s Do Math
+In this game, you control a white triangle – the player character.
+Use the arrow keys (↑ ↓ ← →) to move on the map.
+Each number or math box is a “pushable block”.
+When you move into a block that is empty in front of it, the block will be pushed in the same direction.
+Note:
+✔ You can only push, not pull
+✔ To push, the block must be empty in front
+
+Objective
+Lead the number blocks through the math boxes to create the correct result, then put the number block into the pink swirl box.
+Gameplay Mechanics
+The game works like a “math Sokoban” with 3 main elements:
+Number blocks – contain the current value
+Operator blocks – such as +2, −1, ×2, ÷2… change the number value when pushed
+Goal tiles – where the final result needs to be brought
+Each level requires precise calculation of which operations to put the number block through and in what order to get the correct answer.
+
+Style
+The game “Let’s Do Math” is suitable for:
+Puzzle lovers
+Students who want to practice math thinking
+People who like Sokoban but want a new twist
+The moves are simple, but each level requires strategic thinking, because:
+Pushing the wrong order will cause the number to create the wrong answer
+Sometimes you have to “push the ring” to change the position
+You can’t pull back, so every step is important
